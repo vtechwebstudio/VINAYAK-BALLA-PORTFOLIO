@@ -28,10 +28,10 @@ export default function Projects() {
           </div>
         </Reveal>
 
-        <div className="mt-14 grid gap-4 md:grid-cols-3">
-          {projects.map(({ name, sourceUrl, liveUrl, index }, position) => (
-            <Reveal key={name} delay={position * 0.07}>
-              <article className="group relative flex min-h-[270px] flex-col overflow-hidden border border-white/[0.08] bg-ink p-6 transition-all duration-300 hover:-translate-y-1 hover:border-accent/45 sm:p-7">
+        <div className="mt-14 grid auto-rows-[1fr] gap-4 md:grid-cols-3">
+          {projects.map(({ name, description, sourceUrl, liveUrl, index }, position) => (
+            <Reveal key={name} delay={position * 0.07} className="h-full">
+              <article className="group relative flex h-full min-h-[270px] flex-col overflow-hidden border border-white/[0.08] bg-ink p-6 transition-all duration-300 hover:-translate-y-1 hover:border-accent/45 sm:p-7">
                 <span
                   className="pointer-events-none absolute -right-3 -top-8 font-display text-[8rem] leading-none text-white/[0.025] transition-colors group-hover:text-accent/[0.07]"
                   aria-hidden="true"
@@ -53,8 +53,8 @@ export default function Projects() {
                   {name}
                 </h3>
                 <p className="relative mt-3 max-w-xs text-xs leading-6 text-muted/65">
-                  Repository metadata will be connected in the GitHub integration
-                  phase.
+                  {description ??
+                    'Repository metadata will be connected in the GitHub integration phase.'}
                 </p>
                 <div className="relative mt-auto flex flex-wrap items-center gap-x-4 gap-y-3 pt-8">
                   {liveUrl ? (

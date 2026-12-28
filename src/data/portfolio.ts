@@ -67,9 +67,11 @@ export const skillGroups: {
 
 export const projects = [
   {
-    name: 'The Royal Feast',
-    sourceUrl: `${profile.github}/the-royal-feast`,
-    liveUrl: null,
+    name: 'AURELIA Fine Dining',
+    description:
+      'Responsive full-stack Next.js restaurant website featuring an interactive menu, table reservations, an admin dashboard with authentication, Supabase database and authentication, and validated API routes.',
+    sourceUrl: 'https://github.com/vtechwebstudio/AURELIA-FINE-DINING',
+    liveUrl: 'https://aurelia-fine-dining-seven.vercel.app',
     index: '01',
   },
   {
