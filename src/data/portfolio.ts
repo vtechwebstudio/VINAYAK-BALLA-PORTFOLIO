@@ -71,19 +71,16 @@ export const projects = [
     description:
       'Responsive full-stack Next.js restaurant website featuring an interactive menu, table reservations, an admin dashboard with authentication, Supabase database and authentication, and validated API routes.',
     sourceUrl: 'https://github.com/vtechwebstudio/AURELIA-FINE-DINING',
-    liveUrl: 'https://aurelia-fine-dining-seven.vercel.app',
     index: '01',
   },
   {
     name: 'Haven Estates',
     sourceUrl: `${profile.github}/HAVEN-ESTATE`,
-    liveUrl: 'https://haven-estate-sigma.vercel.app',
     index: '02',
   },
   {
     name: 'LeadPilot AI',
     sourceUrl: `${profile.github}/LEADPILOT-AI`,
-    liveUrl: 'https://leadpilot-ai-ashen.vercel.app',
     index: '03',
   },
 ]

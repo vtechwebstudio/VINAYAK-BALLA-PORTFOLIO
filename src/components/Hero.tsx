@@ -9,7 +9,7 @@ type ProfilePhotoProps = {
 function ProfilePhoto({ compact = false }: ProfilePhotoProps) {
   const prefersReducedMotion = useReducedMotion()
   const photoClass = compact
-    ? 'relative isolate w-24 shrink-0 sm:hidden'
+    ? 'relative isolate w-[36vw] max-w-[140px] shrink-0 sm:hidden'
     : 'relative isolate mx-auto hidden w-full max-w-[390px] sm:block lg:mr-2'
   const mintGlowClass = compact
     ? 'pointer-events-none absolute -inset-[20%] rounded-full opacity-80 blur-[16px]'
@@ -89,8 +89,8 @@ export default function Hero() {
             <span className="h-px w-8 bg-accent" aria-hidden="true" />
             Developer portfolio
           </p>
-          <div className="flex items-center justify-between gap-4 sm:block">
-            <h1 className="max-w-4xl whitespace-nowrap font-display text-[clamp(2rem,9.5vw,2.6rem)] leading-[0.94] tracking-[-0.06em] text-ivory sm:text-[clamp(3.2rem,8vw,6.6rem)]">
+          <div className="flex items-center justify-between gap-1 sm:block">
+            <h1 className="max-w-4xl whitespace-nowrap font-display text-[clamp(1.55rem,7.2vw,2rem)] leading-[0.94] tracking-[-0.06em] text-ivory sm:text-[clamp(3.2rem,8vw,6.6rem)]">
               VINAYAK
               <span className="mt-1 block text-accent">BALLA</span>
             </h1>

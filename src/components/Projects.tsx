@@ -29,7 +29,7 @@ export default function Projects() {
         </Reveal>
 
         <div className="mt-14 grid auto-rows-[1fr] gap-4 md:grid-cols-3">
-          {projects.map(({ name, description, sourceUrl, liveUrl, index }, position) => (
+          {projects.map(({ name, description, sourceUrl, index }, position) => (
             <Reveal key={name} delay={position * 0.07} className="h-full">
               <article className="group relative flex h-full min-h-[270px] flex-col overflow-hidden border border-white/[0.08] bg-ink p-6 transition-all duration-300 hover:-translate-y-1 hover:border-accent/45 sm:p-7">
                 <span
@@ -57,28 +57,14 @@ export default function Projects() {
                     'Repository metadata will be connected in the GitHub integration phase.'}
                 </p>
                 <div className="relative mt-auto flex flex-wrap items-center gap-x-4 gap-y-3 pt-8">
-                  {liveUrl ? (
-                    <a
-                      href={liveUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="inline-flex items-center gap-2 text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-accent transition-colors hover:text-ivory"
-                    >
-                      Live Demo <ArrowUpRight size={13} aria-hidden="true" />
-                    </a>
-                  ) : (
-                    <span className="text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-muted/65">
-                      Not deployed yet
-                    </span>
-                  )}
                   <a
                     href={sourceUrl}
                     target="_blank"
                     rel="noreferrer"
-                    aria-label={`Open ${name} source code on GitHub`}
+                    aria-label={`Open ${name} GitHub repository`}
                     className="inline-flex items-center gap-2 text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-muted transition-colors hover:text-accent"
                   >
-                    Source Code <ArrowUpRight size={13} aria-hidden="true" />
+                    GitHub Repository <ArrowUpRight size={13} aria-hidden="true" />
                   </a>
                 </div>
               </article>
